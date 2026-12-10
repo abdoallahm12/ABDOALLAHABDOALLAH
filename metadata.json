@@ -1,0 +1,6 @@
+{
+  "name": "Study OS",
+  "description": "منصة ذكية متكاملة لإدارة الدراسة لطلبة البكالوريا — الجدول الذكي، التحديات الأسبوعية، المؤقتات، المراجعة المتباعدة، والعمل دون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
